@@ -1,0 +1,8 @@
+openai-agents
+streamlit
+python-dotenv
+requests
+pytest 
+pydantic
+
+-e .
