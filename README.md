@@ -5,9 +5,13 @@ An intelligent travel planning assistant powered by multi-agent AI system that h
 🤖 Multi-Agent System
 
 *Orchestrator Agent: Coordinates all other agents and manages complex multi-intent requests
+
 *Flight Booking Agent: Finds flight options with airlines, prices, and booking links
+
 *Hotel Booking Agent: Recommends accommodations with ratings, amenities, and locations
+
 *Itinerary Planning Agent: Creates detailed day-by-day travel itineraries
+
 *Translator Agent: Provides essential local language phrases with translations
 
 Prerequisites
